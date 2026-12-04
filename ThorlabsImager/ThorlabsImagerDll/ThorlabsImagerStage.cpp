@@ -16,7 +16,7 @@ long getSNByAxes(char axes) //Run Thorlabs.MotionControl.Kinesis.exe to see whic
 		return 27254221;
 	case 'y':
 	case 'Y':
-		return 27254232;
+		return 27254043;
 	case 'z':
 	case 'Z':
 		return 27254238;
@@ -36,7 +36,7 @@ double mmToDeviceUnits(long sn) //Stage SN
 	{
 	case 27254221:
 		return 34609.935;
-	case 27254232:
+	case 27254043:
 		return 34862.567;
 	default:
 		return 100000 / 2.9151;
