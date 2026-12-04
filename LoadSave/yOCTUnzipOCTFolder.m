@@ -84,7 +84,10 @@ elseif isunix
     if z7Status ~= 0
         error('Please Install 7-Zip');
     end
-    z7Cmd = '7z';
+
+    % Clear LD_LIBRARY_PATH when running 7z on Linux to avoid conflicts with 
+    % MATLAB's bundled libraries.
+    z7Cmd = 'LD_LIBRARY_PATH= 7z';
 else
     error('Please Install 7-Zip');
 end
